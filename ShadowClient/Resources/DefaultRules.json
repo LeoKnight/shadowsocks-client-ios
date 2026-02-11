@@ -1,0 +1,68 @@
+{
+    "rules": [
+        {
+            "name": "LAN Direct",
+            "type": "geoip",
+            "pattern": "private",
+            "outbound": "direct",
+            "enabled": true
+        },
+        {
+            "name": "China Domains Direct",
+            "type": "geosite",
+            "pattern": "cn",
+            "outbound": "direct",
+            "enabled": true
+        },
+        {
+            "name": "China IP Direct",
+            "type": "geoip",
+            "pattern": "cn",
+            "outbound": "direct",
+            "enabled": true
+        },
+        {
+            "name": "Ad Blocking",
+            "type": "geosite",
+            "pattern": "category-ads-all",
+            "outbound": "block",
+            "enabled": true
+        },
+        {
+            "name": "Google Proxy",
+            "type": "geosite",
+            "pattern": "google",
+            "outbound": "proxy",
+            "enabled": true
+        },
+        {
+            "name": "Telegram Proxy",
+            "type": "geosite",
+            "pattern": "telegram",
+            "outbound": "proxy",
+            "enabled": true
+        },
+        {
+            "name": "Twitter Proxy",
+            "type": "geosite",
+            "pattern": "twitter",
+            "outbound": "proxy",
+            "enabled": true
+        },
+        {
+            "name": "YouTube Proxy",
+            "type": "geosite",
+            "pattern": "youtube",
+            "outbound": "proxy",
+            "enabled": true
+        },
+        {
+            "name": "Netflix Proxy",
+            "type": "geosite",
+            "pattern": "netflix",
+            "outbound": "proxy",
+            "enabled": true
+        }
+    ],
+    "finalOutbound": "proxy"
+}
